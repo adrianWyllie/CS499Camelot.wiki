@@ -1,3 +1,21 @@
+#Meeting 3
+* Meet Start Time 
+* Date: 2/14/2020
+* Attendees: Mitchell Dennis, Travis Conley, Zachary Moore, and Adrian Wyllie
+* Subject: Project Plan Assignment
+
+## Discussion on Project Plan
+* Created 3 documents required for assignment
+* Discussed what would get done during meeting and what would be done over the weekend
+* Discussed project risk and potential mitigation
+* Began high level discussion of potential story lines
+* Developed High-level schedule
+* Delegated Requirements Document sections to each person
+* Zach - Appendices and Development Target and Environments
+* Mitchell - Project Overview and Table of Contents
+* Travis - Introduction and User Interaction
+* Adrian - System Model and Feasibility
+
 # Meeting 2
 * Meet Start Time: 4:11pm
 * Date: 2/7/20
