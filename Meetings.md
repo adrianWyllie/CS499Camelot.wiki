@@ -1,4 +1,4 @@
-#Meeting 3
+# Meeting 3
 * Meet Start Time 
 * Date: 2/14/2020
 * Attendees: Mitchell Dennis, Travis Conley, Zachary Moore, and Adrian Wyllie
