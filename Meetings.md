@@ -1,5 +1,5 @@
 # Meeting 3
-* Meet Start Time 
+* Meet Start Time: 4:00pm
 * Date: 2/14/2020
 * Attendees: Mitchell Dennis, Travis Conley, Zachary Moore, and Adrian Wyllie
 * Subject: Project Plan Assignment
@@ -15,6 +15,9 @@
 * Mitchell - Project Overview and Table of Contents
 * Travis - Introduction and User Interaction
 * Adrian - System Model and Feasibility
+* Plan for 80% to be done by Monday at 5pm
+*Tuesday - mini stand up to polish up project plan and determine next week material (story planning)
+* Meeting End Time: 5:15pm
 
 # Meeting 2
 * Meet Start Time: 4:11pm
