@@ -1,1 +1,2 @@
-lorem ipsum
+# Working on Project Plan Assignment
+I got the idea to create a use case diagram to better understand all the facets in which a person playing the game would interact with the game engine and consequently interact with the experience manager. This will give us a better idea of all the things we need to consider when coding the individual scenes. 
