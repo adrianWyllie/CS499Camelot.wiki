@@ -1,3 +1,12 @@
+# Meeting 4
+* Meet Start Time: 2:00pm
+* Date: 2/19/2020
+* Attendees: Travis Conley, Dr. Ware, Zach Moore
+* Subject: Project Update with Dr. Ware
+
+## Update with Dr. Ware
+* 
+
 # Meeting 3
 * Meet Start Time: 4:00pm
 * Date: 2/14/2020
