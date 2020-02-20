@@ -1,3 +1,13 @@
+# 2/19/2020
+* Installed pytest library
+* Had great difficulty organizing the test structure. Going to leave the test file in the same folder for now
+* Got pytest officially working with one test case
+* Started mock for scene 1
+* Broke begin game set up into its own function
+* Messed around with fragmenting input for sit function
+* Added Queen to the scene
+* Learned more about how to format EnableIcon()
+
 # 2/18/2020
 * Created local repository for experience manager on my laptop
 * Copied example python experience manager into repository
