@@ -5,7 +5,13 @@
 * Subject: Project Update with Dr. Ware
 
 ## Update with Dr. Ware
-* 
+* Pitched murder mystery story idea
+* Showcased attack bug
+* Try to showcase a lot of actions
+* Limited in item placement
+* Testing may be able to be completed through replaying a log
+* Cutscene would be nice
+
 
 # Meeting 3
 * Meet Start Time: 4:00pm
