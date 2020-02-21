@@ -4,6 +4,8 @@
 * Created multitude of characters and items for scene 1
 * Moved beginning function to own file
 * Moved action function to own file
+* Created Beginning Cutscene
+* Logged Bugs with camera positioning
 
 # 2/19/2020
 * Installed pytest library
