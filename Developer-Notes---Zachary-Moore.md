@@ -2,6 +2,8 @@
 * Implemented a way to manually communicate with Camelot while in the automated experience manager
 * Added Sit and Talk action functions
 * Created multitude of characters and items for scene 1
+* Moved beginning function to own file
+* Moved action function to own file
 
 # 2/19/2020
 * Installed pytest library
