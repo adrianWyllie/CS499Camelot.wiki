@@ -1,3 +1,9 @@
+# 2/23/2020
+* Started separation of files into each scene
+* Brainstormed on master controller input problem
+* Found a solution with a master game controller and a master action controller
+* Got the opening cutscene in a good place
+
 # 2/20/2020
 * Implemented a way to manually communicate with Camelot while in the automated experience manager
 * Added Sit and Talk action functions
