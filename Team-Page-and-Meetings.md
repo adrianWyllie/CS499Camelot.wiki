@@ -1,3 +1,17 @@
+# Meeting 5
+* Meet Start Time: 2:00pm
+* Date: 2/21/2020
+* Attendees: Travis Conley, Zach Moore, Adrian Wylie
+* Subject: Story Meeting
+## Story Design
+* Talked through each scene the story would contain
+* Assigned each member a scene to work on
+* Zach - scene one, castle introduction and queen assassination
+* Travis - scene two, dungeon capture and escape
+* Adrian - scene three, alchemy shop and potential murderer discovery (and scene 2.5, hub area for game play)
+* Mitchel - scene four, tavern investigation and endgame outcomes
+* Discussed specific customer requirement tie-ins through story elements
+
 # Meeting 4
 * Meet Start Time: 2:00pm
 * Date: 2/19/2020
@@ -31,7 +45,7 @@
 * Travis - Introduction and User Interaction
 * Adrian - System Model and Feasibility
 * Plan for 80% to be done by Monday at 5pm
-*Tuesday - mini stand up to polish up project plan and determine next week material (story planning)
+* Tuesday - mini stand up to polish up project plan and determine next week material (story planning)
 * Meeting End Time: 5:15pm
 
 # Meeting 2
