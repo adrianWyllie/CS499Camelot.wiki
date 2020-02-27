@@ -1,7 +1,10 @@
 # 2/27/2020
 * Added more characters to scene 1
 * Added inventory key to master actions list
-
+* Created generic talk action with talk action controller
+* Added dialogue for a majority of the characters
+* Added new line bug to Trello board
+* Added Pickup bug to Trello board
 # 2/23/2020
 * Started separation of files into each scene
 * Brainstormed on master controller input problem
