@@ -1,3 +1,7 @@
+# 2/27/2020
+* Added more characters to scene 1
+* Added inventory key to master actions list
+
 # 2/23/2020
 * Started separation of files into each scene
 * Brainstormed on master controller input problem
