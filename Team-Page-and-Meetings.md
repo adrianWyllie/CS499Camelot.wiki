@@ -1,5 +1,5 @@
 # Meeting 5
-* Meet Start Time: 2:00pm
+* Meet Start Time: 5:00pm
 * Date: 2/21/2020
 * Attendees: Travis Conley, Zach Moore, Adrian Wylie
 * Subject: Story Meeting
