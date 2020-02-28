@@ -1,3 +1,10 @@
+# Meeting 6
+* Meet Start Time: 4:00pm
+* Date: 2/28/2020
+* Attendees: Travis Conley, Zach Moore, Adrian Wylie
+* Subject: Architecture Meeting
+## Architecture Design
+
 # Meeting 5
 * Meet Start Time: 5:00pm
 * Date: 2/21/2020
