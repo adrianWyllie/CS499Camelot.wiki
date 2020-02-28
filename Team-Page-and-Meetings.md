@@ -1,9 +1,14 @@
 # Meeting 6
 * Meet Start Time: 4:00pm
 * Date: 2/28/2020
-* Attendees: Travis Conley, Zach Moore, Adrian Wylie
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
 * Subject: Architecture Meeting
 ## Architecture Design
+* Discussed project design
+* functionality of master_action_controller - actions that should always be available to the player
+  * scene__number__controller - 
+* functionality of master_game_controller - dictates flow of game from startup to scene one, two, etc.
+* global_game_states - important game changing variables tied to specific story points (as well as possibly inventory)
 
 # Meeting 5
 * Meet Start Time: 5:00pm
