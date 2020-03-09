@@ -1,3 +1,9 @@
+### Week of 2/26 - 3/2
+* Completed setup for scene two
+* Added interactable icons for all the objects placed during setup
+* Worked on logic for handling various events during scene two
+* Added to inventory system management started by Zach Moore
+
 ### Week of 2/18 - 2/25
 * Attended meeting regarding project story design
 * I was assigned scene two, the dungeon capture/prisoner escape scene
