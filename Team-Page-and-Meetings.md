@@ -5,9 +5,13 @@
 * Subject: Project Update with Dr. Ware
 
 ## Update with Dr. Ware
+* Showcased our work so far, a demo leading up to scene two
 * Discussed architecture assignment
 * Explained architecture to Dr. Ware
-* 
+* Dr. Ware suggested splitting up our talk_controller file into more scene specific files
+* Discussed Camelot's use of navigation mesh over colliders
+* Learned that Camelot accepts many different simultaneous commands
+* Planned next meeting for March 26th
 
 # Meeting 6
 * Meet Start Time: 4:00pm
