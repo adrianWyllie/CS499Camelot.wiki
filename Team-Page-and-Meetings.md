@@ -1,3 +1,14 @@
+# Meeting 7
+* Meet Start Time: 10:00am
+* Date: 3/5/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie, and Dr. Ware
+* Subject: Project Update with Dr. Ware
+
+## Update with Dr. Ware
+* Discussed architecture assignment
+* Explained architecture to Dr. Ware
+* 
+
 # Meeting 6
 * Meet Start Time: 4:00pm
 * Date: 2/28/2020
