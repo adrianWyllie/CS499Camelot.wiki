@@ -8,7 +8,7 @@
 * Showcased our work so far, a demo leading up to scene two
 * Discussed architecture assignment
 * Explained architecture to Dr. Ware
-* Dr. Ware suggested splitting up our talk_controller file into more scene specific files
+* Dr. Ware suggested splitting up our talk_controller file into more scene-specific files
 * Discussed Camelot's use of navigation mesh over colliders
 * Learned that Camelot accepts many different simultaneous commands
 * Planned next meeting for March 26th
@@ -21,8 +21,8 @@
 ## Architecture Design
 * Discussed project design
 * functionality of master_action_controller - actions that should always be available to the player
-  * scene_(number)_controller - scene specific actions that the player can take
-* functionality of master_game_controller - dictates flow of game from startup to scene one, two, etc.
+  * scene_(number)_controller - scene-specific actions that the player can take
+* functionality of master_game_controller - dictates the flow of the game from startup to scene one, two, etc.
   * talk_controller - handles dialog
 * global_game_states - important game changing variables tied to specific story points (as well as possibly inventory)
 * Discussed architecture assignment
@@ -42,8 +42,8 @@
 * Assigned each member a scene to work on
 * Zach - scene one, castle introduction and queen assassination
 * Travis - scene two, dungeon capture and escape
-* Adrian - scene three, alchemy shop and potential murderer discovery (and scene 2.5, hub area for game play)
-* Mitchel - scene four, tavern investigation and endgame outcomes
+* Adrian - scene three, alchemy shop and potential murderer discovery (and scene 2.5, hub area for gameplay)
+* Mitchel - scene two and a half and four, tavern investigation and endgame outcomes
 * Discussed specific customer requirement tie-ins through story elements
 
 # Meeting 4
@@ -68,22 +68,22 @@
 * Subject: Project Plan Assignment
 
 ## Discussion on Project Plan
-* Created 3 documents required for assignment
-* Discussed what would get done during meeting and what would be done over the weekend
+* Created 3 documents required for the assignment
+* Discussed what would get done during the meeting and what would be done over the weekend
 * Discussed project risk and potential mitigation
-* Began high level discussion of potential story lines
+* Began high-level discussion of potential storylines
 * Developed High-level schedule
 * Delegated Requirements Document sections to each person
 * Zach - Appendices and Development Target and Environments
 * Mitchell - Project Overview and Table of Contents
 * Travis - Introduction and User Interaction
 * Adrian - System Model and Feasibility
-* Plan for 80% to be done by Monday at 5pm
-* Tuesday - mini stand up to polish up project plan and determine next week material (story planning)
-* Meeting End Time: 5:15pm
+* Plan for 80% to be done by Monday at 5 pm
+* Tuesday - mini stand up to polish up the project plan and determine next week material (story planning)
+* Meeting End Time: 5:15 pm
 
 # Meeting 2
-* Meet Start Time: 4:11pm
+* Meet Start Time: 4:11 pm
 * Date: 2/7/20
 * Attendees: Mitchell Dennis, Travis Conley, Zachary Moore
 * Subject: User Story Assignment
@@ -91,8 +91,8 @@
 ## Group discussion on user stories. 
 * Group read through user story documents provided in assignment description.
 * Reviewed rubric to see what was required of the user stories
-* Travis created google doc for user story assignment
-* Developed user story for narrative game enthusiast
+* Travis created a google doc for the user story assignment
+* Developed user story for the narrative game enthusiast
 * Developed user story for Camelot developers
 * Developed user story for different OS users
 * Acceptance criteria create for User stories
