@@ -1,4 +1,11 @@
-### Week of 2/26 - 3/2
+### Week of 3/03 - 3/10
+* Started architecture design assignment
+* Presented architecture to Dr. Ware during biweekly meeting
+* Reported bug of Pickup() function in Camelot prevents proper actions to access world inventories (chests, piles, etc.)
+* Camelot developer team is working on fixing this issue, should be resolved on next release of Camelot
+* Added finishing touches to architecture assignment and PowerPoint
+
+### Week of 2/26 - 3/02
 * Completed setup for scene two
 * Added interactable icons for all the objects placed during setup
 * Worked on logic for handling various events during scene two
