@@ -1,4 +1,8 @@
 # 3/3/2020
+* Downloaded Version 3
+* Fixed bug with conversation introduced by new version
+
+# 3/3/2020
 * Fixed logic around detecting queen's death
 * Started working on post death actions
 * Started arrest cutscene
