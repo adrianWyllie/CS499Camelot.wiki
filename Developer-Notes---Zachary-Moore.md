@@ -1,6 +1,9 @@
-# 3/3/2020
+# 3/23/2020
 * Downloaded Version 3
 * Fixed bug with conversation introduced by new version
+* Abstracted dialogue function to take up less lines of code
+* Improved optimization by checking which actions need error catching
+* Reported 5 bugs with Camelot
 
 # 3/3/2020
 * Fixed logic around detecting queen's death
