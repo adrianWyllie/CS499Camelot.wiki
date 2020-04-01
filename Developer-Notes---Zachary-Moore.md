@@ -1,3 +1,9 @@
+# 4/1/2020
+* Added QueensCup clue to scene one
+* Added post queen death dialogue options
+* Moved ledger location
+* Added Taste tester clue
+
 # 3/23/2020
 * Downloaded Version 3
 * Fixed bug with conversation introduced by new version
