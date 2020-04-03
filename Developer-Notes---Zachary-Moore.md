@@ -1,3 +1,14 @@
+# 4/3/2020
+* Created Storage Scene
+* Moved tester into this scene
+* Added Alchemist Note clue
+* Added potion bottle in chest clue
+* Added logic to avoid bug with guards while in storage closet
+* Added arrest after exiting storage scene
+* Fixed bug with Grand Maester's speech
+* Deleted Timer aspect, made guards come when you try to leave.
+* Reported spotlight bug
+
 # 4/1/2020
 * Added QueensCup clue to scene one
 * Added post queen death dialogue options
