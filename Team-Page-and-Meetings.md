@@ -5,12 +5,14 @@
 * Subject: Project Update
 
 ## Group Meeting and Code Review
-* All four group members met over Zoom to discuss the completed MVP
+* All four group members met over Zoom to discuss the project
 * Zach shared his screen and walked through scene one
 * We talked over Zach's code and fixed a few issues
 * Travis shared his screen and walked through scene two
 * Discussed several bugs within scene two and potential fixes
 * Adrian and Mitchel discussed their progress
+* The minimum viable product is expected to be finished by Sunday
+* Set up a meeting for Sunday, April 5th
 
 # Meeting 8
 * Meet Start Time: 4:00pm
