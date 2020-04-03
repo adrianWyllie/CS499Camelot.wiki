@@ -1,3 +1,25 @@
+# Meeting 9
+* Meet Start Time: 4:00pm
+* Date: 4/3/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
+* Subject: Project Update with Dr. Ware
+
+## Group Meeting and Code Review
+* All four group members met over Zoom to discuss the completed MVP
+* Zach shared his screen and walked through scene one
+* We talked over Zach's code and fixed a few issues
+* Travis shared his screen and walked through scene two
+* Discussed several bugs within scene two and potential fixes
+* Adrian and Mitchel discussed their progress
+
+# Meeting 8
+* Meet Start Time: 4:00pm
+* Date: 3/5/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
+* Subject: 
+
+## 8
+
 # Meeting 7
 * Meet Start Time: 10:00am
 * Date: 3/5/2020
