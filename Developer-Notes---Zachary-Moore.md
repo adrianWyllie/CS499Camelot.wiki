@@ -8,6 +8,9 @@
 * Fixed bug with Grand Maester's speech
 * Deleted Timer aspect, made guards come when you try to leave.
 * Reported spotlight bug
+* Created ruins place for accusations
+* Populated Ruins scene with characters
+* Made modular for accusations
 
 # 4/1/2020
 * Added QueensCup clue to scene one
