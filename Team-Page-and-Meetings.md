@@ -1,3 +1,16 @@
+# Meeting 10
+* Meet Start Time: 6:00pm
+* Date: 4/5/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
+* Subject: Project Update
+
+## Group Meeting and Code Review
+* All four group members met over Zoom to discuss the project
+* Travis talked through the clue management system
+* Discussed deadline of April 9th for MVP
+* Mitchel and Adrian shared their progress
+* All basics for every scene were completed
+
 # Meeting 9
 * Meet Start Time: 4:00pm
 * Date: 4/3/2020
