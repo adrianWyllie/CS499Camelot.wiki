@@ -8,7 +8,7 @@
 * Talking from afar
 * Naming convention (scenes/place name)
 * Spacing for inventory items
-* In dungeon scene, give 2 options to try and convince guard?
+* In dungeon scene, give 2 options to try and convince guard? EnableIcon on guard to indicate that she's unconcious
 
 # Meeting 10
 * Meet Start Time: 6:00pm
