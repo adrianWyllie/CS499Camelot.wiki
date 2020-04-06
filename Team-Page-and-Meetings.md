@@ -8,6 +8,7 @@
 * Keyboard Interrupts breaks the game?
 * Error handling!
 * Attacking guard misses sometimes?
+* Show Narration Skips, need function for it
 
 # Meeting 11
 * Meet Start Time: 5:00pm
