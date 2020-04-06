@@ -1,6 +1,15 @@
+# Meeting 12
+* Meet Start Time: 5:00pm
+* Date: 4/7/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
+* Subject: Project Update for Thursday Meeting
+
+## Action Items
+* Keyboard Interrupts breaks the game?
+
 # Meeting 11
 * Meet Start Time: 5:00pm
-* Date: 4/5/2020
+* Date: 4/6/2020
 * Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
 * Subject: Project Update for Thursday Meeting
 
