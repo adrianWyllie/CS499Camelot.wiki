@@ -1,4 +1,13 @@
 # 4/3/2020
+* Performed full integration of city scene into existing game code
+* Renamed controllers for consistency
+* Organized global game state variables by scene
+* Debugged import statements and sanitized them
+* Formatted game controller to have smooth scene transitions
+* Debugged missing paranthesis in city_setup file
+* Fixed bug in inventory management system
+
+# 4/3/2020
 * Created Storage Scene
 * Moved tester into this scene
 * Added Alchemist Note clue
