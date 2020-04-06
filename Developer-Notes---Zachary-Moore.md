@@ -6,6 +6,7 @@
 * Formatted game controller to have smooth scene transitions
 * Debugged missing paranthesis in city_setup file
 * Fixed bug in inventory management system
+* Fixed Dungeon scene show dialog function
 
 # 4/3/2020
 * Created Storage Scene
