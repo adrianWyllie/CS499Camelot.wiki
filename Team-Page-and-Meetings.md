@@ -4,7 +4,7 @@
 * Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
 * Subject: Project Update for Thursday Meeting
 
-##Questions for meeting
+## Action Items
 * Talking from afar
 * Naming convention (scenes/place name): switching naming of 'scenes' to the names of the places the scenes take place
 * Spacing for inventory items
