@@ -7,6 +7,7 @@
 ##Questions for meeting
 * Talking from afar
 * Naming convention (scenes/place name)
+* Spacing for inventory items
 
 # Meeting 10
 * Meet Start Time: 6:00pm
