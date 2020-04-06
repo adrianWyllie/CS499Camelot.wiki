@@ -6,13 +6,17 @@
 
 ##Questions for meeting
 * Talking from afar
-* Naming convention (scenes/place name)
+* Naming convention (scenes/place name): switching naming of 'scenes' to the names of the places the scenes take place
 * Spacing for inventory items
-* In dungeon scene, give 2 options to try and convince guard? EnableIcon on guard to indicate that she's unconcious. Change alchemist book option?
-* Use cloth to indicate John can put on his clothes from the castle
-* Add sit master action for chair?
-* Make scroll on table instead of book position in front of chair?
-* Easter egg or specific clue on bookshelf?
+* In dungeon scene, give multiple options for conversation/confrontation with guard
+* In dungeon scene, give additional narration to show the guard is unconscious, not dead
+* In dungeon scene, add clothes change to the chest
+* In dungeon scene, add an additional clue to the bookshelf
+* Update clue screen to be more readable
+* Added a sit master action for chair
+* In dungeon scene, make a scroll on the table (instead of book) positioned in front of chair
+* Adrian and Mitchel are to get Camelot working
+* Set up a way to track the scene the player is leaving from
 
 # Meeting 10
 * Meet Start Time: 6:00pm
