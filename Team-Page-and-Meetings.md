@@ -8,7 +8,11 @@
 * Talking from afar
 * Naming convention (scenes/place name)
 * Spacing for inventory items
-* In dungeon scene, give 2 options to try and convince guard? EnableIcon on guard to indicate that she's unconcious
+* In dungeon scene, give 2 options to try and convince guard? EnableIcon on guard to indicate that she's unconcious. Change alchemist book option?
+* Use cloth to indicate John can put on his clothes from the castle
+* Add sit master action for chair?
+* Make scroll on table instead of book position in front of chair?
+* Easter egg or specific clue on bookshelf?
 
 # Meeting 10
 * Meet Start Time: 6:00pm
