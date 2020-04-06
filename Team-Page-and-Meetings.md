@@ -6,6 +6,8 @@
 
 ## Action Items
 * Keyboard Interrupts breaks the game?
+* Error handling!
+* Attacking guard misses sometimes?
 
 # Meeting 11
 * Meet Start Time: 5:00pm
