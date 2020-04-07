@@ -9,28 +9,26 @@ Mitchell
 * Finish moving characters
 * Rigorous Testing of each scene
 * Fix Dialogue
+
 Zach
 * Add clues to scene one to clue system
 * Finish Accusation scene
 * Implement EnableIcon for accusing everyone
-* Add begin game controls\n
-Travis\n
+* Add begin game controls
+
+Travis
 * In dungeon scene, give multiple options for conversation/confrontation with guard
 * In dungeon scene, give additional narration to show the guard is unconscious, not dead
 * In dungeon scene, add clothes change to the chest
 * In dungeon scene, add an additional clue to the bookshelf
-* Spacing for inventory items\n
-Adrian\n
+* Spacing for inventory items
+
+Adrian
 * Give EnableIcon's fifth parameter
 
-* Keyboard Interrupts breaks the game?
-* Error handling!
-* Attacking guard misses sometimes?
-* Show Narration Skips, need function for it
-* Add clues to your scenes
-* Begging narration for game instructions?
-Everyone\n
+Everyone
 * Download new Camelot
+* Add your clues
 
 # Meeting 11
 * Meet Start Time: 5:00pm
