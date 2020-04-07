@@ -25,6 +25,9 @@ Travis
 
 Adrian
 * Give EnableIcon's fifth parameter
+* Close Narration function
+* Create add clue file and arrange imports
+* See if std out is different in mac
 
 Everyone
 * Download new Camelot
