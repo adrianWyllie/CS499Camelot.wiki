@@ -9,6 +9,8 @@
 * Error handling!
 * Attacking guard misses sometimes?
 * Show Narration Skips, need function for it
+* Add clues to your scenes
+* Begging narration for game instructions?
 
 # Meeting 11
 * Meet Start Time: 5:00pm
