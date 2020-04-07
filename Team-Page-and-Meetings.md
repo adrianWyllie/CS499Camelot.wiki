@@ -6,26 +6,30 @@
 
 ## Action Items
 Mitchell
+* Finish moving characters
+* Rigorous Testing of each scene
+* Fix Dialogue
 Zach
 * Add clues to scene one to clue system
 * Finish Accusation scene
 * Implement EnableIcon for accusing everyone
-* Add begin game controls
-Travis
+* Add begin game controls\n
+Travis\n
 * In dungeon scene, give multiple options for conversation/confrontation with guard
 * In dungeon scene, give additional narration to show the guard is unconscious, not dead
 * In dungeon scene, add clothes change to the chest
 * In dungeon scene, add an additional clue to the bookshelf
-* Spacing for inventory items
-Adrian
+* Spacing for inventory items\n
+Adrian\n
 * Give EnableIcon's fifth parameter
+
 * Keyboard Interrupts breaks the game?
 * Error handling!
 * Attacking guard misses sometimes?
 * Show Narration Skips, need function for it
 * Add clues to your scenes
 * Begging narration for game instructions?
-Everyone
+Everyone\n
 * Download new Camelot
 
 # Meeting 11
