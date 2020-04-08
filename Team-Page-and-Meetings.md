@@ -45,6 +45,9 @@ Adrian
 Everyone
 * 
 
+##  General Notes
+* Click on clue system for execution?
+
 # Meeting 12
 * Meet Start Time: 5:00pm
 * Date: 4/7/2020
