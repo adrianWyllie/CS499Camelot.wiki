@@ -47,6 +47,7 @@ Everyone
 
 ##  General Notes
 * Click on clue system for execution?
+* Reset function for end game. Change how things are called to ensure consecutive replayability
 
 # Meeting 12
 * Meet Start Time: 5:00pm
