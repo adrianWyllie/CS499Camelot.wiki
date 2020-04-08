@@ -1,3 +1,50 @@
+# Meeting 13
+* Meet Start Time: 5:00pm
+* Date: 4/8/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie
+* Subject: Project Update for Thursday Meeting
+
+## Update on Yesterday's Action Items
+Mitchell
+* Finish moving characters
+* Rigorous Testing of each scene
+* Fix Dialogue
+
+Zach
+* Add clues to scene one to clue system
+* Finish Accusation scene
+* Implement EnableIcon for accusing everyone
+* Add begin game controls
+
+Travis
+* In dungeon scene, give multiple options for conversation/confrontation with guard
+* In dungeon scene, give additional narration to show the guard is unconscious, not dead
+* In dungeon scene, add clothes change to the chest
+* In dungeon scene, add an additional clue to the bookshelf
+* Spacing for inventory items
+
+Adrian
+* Give EnableIcon's fifth parameter
+* Close Narration function
+* Create add clue file and arrange imports
+* See if std out is different in mac
+
+## New Action Items
+Mitchell
+*
+
+Zach
+* 
+
+Travis
+* 
+
+Adrian
+* 
+
+Everyone
+* 
+
 # Meeting 12
 * Meet Start Time: 5:00pm
 * Date: 4/7/2020
