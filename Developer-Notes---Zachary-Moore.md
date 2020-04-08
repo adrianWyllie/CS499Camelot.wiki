@@ -6,6 +6,9 @@
 * Replaced all scene naming convention with place name convention
 * Started template for clue picking system
 * Implemented execution dialogue for main perpetrators
+* Reported dialogue highlighting bug
+* Reported city sky bug
+* Finished execution scene
 
 # 4/7/2020
 * Fixed bugged that prevented the character from punching the guard in the dungeon scene
