@@ -7,7 +7,7 @@
 ## Update on Yesterday's Action Items
 Mitchell
 * Finish moving characters - Fixed
-* Rigorous Testing of each scene - 
+* Rigorous Testing of each scene - Fixed
 * Fix Dialogue - fixed with new update. Fixed Devon Dialog
 
 Zach
