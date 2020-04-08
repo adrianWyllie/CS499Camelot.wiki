@@ -1,5 +1,8 @@
 # 4/7/2020
 * Fixed bugged that prevented the character from punching the guard in the dungeon scene
+* Added clues from scene_one to the clue system
+* Implemented global list of characters
+* Implemented global accusation system
 
 # 4/6/2020
 * Performed full integration of city scene into existing game code
