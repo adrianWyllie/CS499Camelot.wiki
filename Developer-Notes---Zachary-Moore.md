@@ -1,3 +1,8 @@
+# 4/8/2020
+* Reported bug that prevents new line in dialogue and narration
+* Reported bug that prevents prevents the king from sitting in the ruins throne
+* Merged ending cutscenes into current master
+
 # 4/7/2020
 * Fixed bugged that prevented the character from punching the guard in the dungeon scene
 * Added clues from scene_one to the clue system
