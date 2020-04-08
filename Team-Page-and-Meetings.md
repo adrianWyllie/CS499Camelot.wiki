@@ -36,10 +36,11 @@ Mitchell
 * Report Sitting in tavern bugs for stools
 
 Zach
-* 
+* Fix End Cut Scene Transition
+* Test scene one
 
 Travis
-* 
+* Fix start of dungeon scene
 
 Adrian
 * 
@@ -51,6 +52,7 @@ Everyone
 * Click on clue system for execution?
 * Reset function for end game. Change how things are called to ensure consecutive replayability
 * Start thinking of replayability elements. How you talked to someone can affect the clues you will receive (think TellTale games)
+* Leave the city Easter Egg
 
 # Meeting 12
 * Meet Start Time: 5:00pm
