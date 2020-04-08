@@ -17,17 +17,17 @@ Zach
 * Add begin game controls
 
 Travis
-* In dungeon scene, give multiple options for conversation/confrontation with guard
-* In dungeon scene, give additional narration to show the guard is unconscious, not dead
-* In dungeon scene, add clothes change to the chest
-* In dungeon scene, add an additional clue to the bookshelf
-* Spacing for inventory items
+* In dungeon scene, give multiple options for conversation/confrontation with guard - Fixed
+* In dungeon scene, give additional narration to show the guard is unconscious, not dead - Fixed
+* In dungeon scene, add clothes change to the chest - Fixed
+* In dungeon scene, add an additional clue to the bookshelf - Fixed
+* Spacing for inventory items - Fixed
 
 Adrian
-* Give EnableIcon's fifth parameter
-* Close Narration function
-* Create add clue file and arrange imports
-* See if std out is different in mac
+* Give EnableIcon's fifth parameter - Fixed 
+* Close Narration function - To be done by Travis
+* Create add clue file and arrange imports - update with new clue function
+* See if std out is different in mac - Follow up with Ware
 
 ## New Action Items
 Mitchell
@@ -41,12 +41,15 @@ Zach
 
 Travis
 * Fix start of dungeon scene
+* Rigorous testing of your scene
+* Switch Book and Scroll
+* Implement Narration close function
 
 Adrian
-* 
+* Leave Function
 
 Everyone
-* 
+* Run the game a couple times
 
 ##  General Notes
 * Click on clue system for execution?
