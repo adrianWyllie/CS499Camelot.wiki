@@ -2,6 +2,8 @@
 * Reported bug that prevents new line in dialogue and narration
 * Reported bug that prevents prevents the king from sitting in the ruins throne
 * Merged ending cutscenes into current master
+* Setup meeting with Dr. Ware and Dr. Hayes
+* Replaced all scene naming convention with place name convention
 
 # 4/7/2020
 * Fixed bugged that prevented the character from punching the guard in the dungeon scene
