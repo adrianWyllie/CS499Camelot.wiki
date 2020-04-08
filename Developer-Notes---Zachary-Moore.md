@@ -4,6 +4,8 @@
 * Merged ending cutscenes into current master
 * Setup meeting with Dr. Ware and Dr. Hayes
 * Replaced all scene naming convention with place name convention
+* Started template for clue picking system
+* Implemented execution dialogue for main perpetrators
 
 # 4/7/2020
 * Fixed bugged that prevented the character from punching the guard in the dungeon scene
