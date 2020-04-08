@@ -6,9 +6,9 @@
 
 ## Update on Yesterday's Action Items
 Mitchell
-* Finish moving characters
-* Rigorous Testing of each scene
-* Fix Dialogue
+* Finish moving characters - Fixed
+* Rigorous Testing of each scene - 
+* Fix Dialogue - fixed with new update. Fixed Devon Dialog
 
 Zach
 * Add clues to scene one to clue system
@@ -31,7 +31,9 @@ Adrian
 
 ## New Action Items
 Mitchell
-*
+* DisableIcons for city doors not in use
+* Ensure Integrity of tavern scene
+* Report Sitting in tavern bugs for stools
 
 Zach
 * 
