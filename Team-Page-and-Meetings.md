@@ -48,6 +48,7 @@ Everyone
 ##  General Notes
 * Click on clue system for execution?
 * Reset function for end game. Change how things are called to ensure consecutive replayability
+* Start thinking of replayability elements. How you talked to someone can affect the clues you will receive (think TellTale games)
 
 # Meeting 12
 * Meet Start Time: 5:00pm
