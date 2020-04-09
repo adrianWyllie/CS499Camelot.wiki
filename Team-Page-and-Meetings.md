@@ -1,3 +1,12 @@
+# Meeting 14
+* Meet Start Time: 10:00am
+* Date: 4/9/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie, Dr. Ware
+* Subject: Update with Dr. Ware
+
+
+
+
 # Meeting 13
 * Meet Start Time: 5:00pm
 * Date: 4/8/2020
