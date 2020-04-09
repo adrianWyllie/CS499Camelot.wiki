@@ -4,6 +4,8 @@
 * Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wylie, Dr. Ware
 * Subject: Update with Dr. Ware
 
+Thoughts:
+Use inventory system for clues
 
 
 
