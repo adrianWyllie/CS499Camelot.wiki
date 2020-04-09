@@ -6,6 +6,15 @@
 
 Thoughts:
 Use inventory system for clues
+WalkToSpot() preferred not to use
+Report Candles Hovering
+Report People blocking doors
+Report Alchemist Shop Door
+Expressions in later scenes
+Report Stool sitting bug
+Replayability functions
+Background music, interaction sound affects
+Add Credits, SetTitle()
 
 
 
