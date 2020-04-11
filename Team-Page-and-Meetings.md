@@ -11,6 +11,7 @@ Mitchel
 * Apply appropriate facial expressions (maybe some interactivity)
 * Add some diversity
 * Add new lines where appropriate \\n
+
 Zach
 * Comment your files
 * Add noise interactions and background music
