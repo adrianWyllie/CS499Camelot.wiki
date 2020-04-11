@@ -1,3 +1,12 @@
+# 4/9/2020
+* Wrote comments for the master game controller file
+* Reorganized master game controller function to make replayable
+* Wrote comments for the action file
+* Wrote comments for the add_clue file
+* Wrote comments for castle_setup file
+* Wrote comments for begin_game file
+
+
 # 4/8/2020
 * Reported bug that prevents new line in dialogue and narration
 * Reported bug that prevents prevents the king from sitting in the ruins throne
