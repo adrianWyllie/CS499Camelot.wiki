@@ -1,3 +1,38 @@
+# Meeting 15
+* Meet Start Time: 5:00pm
+* Date: 4/11/2020
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
+* Subject: Project Update for 4/16 Meeting
+
+## New Action Items
+Mitchel
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+Zach
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+
+Travis
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+
+Adrian
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+
+
 # Meeting 14
 * Meet Start Time: 10:00am
 * Date: 4/9/2020
