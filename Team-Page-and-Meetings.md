@@ -11,6 +11,7 @@ Mitchel
 * Apply appropriate facial expressions (maybe some interactivity)
 * Add some diversity
 * Add new lines where appropriate \\n
+* Report People blocking doors
 
 Zach
 * Comment your files
@@ -18,6 +19,7 @@ Zach
 * Apply appropriate facial expressions (maybe some interactivity)
 * Add some diversity
 * Add new lines where appropriate \\n
+* Inventory System (Clue)
 
 Travis
 * Comment your files
@@ -25,6 +27,9 @@ Travis
 * Apply appropriate facial expressions (maybe some interactivity)
 * Add some diversity
 * Add new lines where appropriate \\n
+* Report Candles Hovering
+* Add SetTitle()
+* Add Credits, Resume, Quit Handlers
 
 Adrian
 * Comment your files
@@ -43,11 +48,6 @@ Adrian
 Thoughts:
 * Use inventory system for clues
 * WalkToSpot() preferred not to use
-* Report Candles Hovering
-* Report People blocking doors
-* Report Alchemist Shop Door
-* Expressions in later scenes
-* Report Stool sitting bug
 * Replayability functions
 * Background music, interaction sound affects
 * Add Credits, SetTitle()
