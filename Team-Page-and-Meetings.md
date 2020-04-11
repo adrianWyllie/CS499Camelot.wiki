@@ -1,3 +1,57 @@
+# Meeting 16
+* Meet Start Time: 5:00pm
+* Date: 4/12/2020
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
+* Subject: Project Update for 4/16 Meeting
+
+## Update on Yesterday's Action Items
+Mitchel
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+* Report People blocking doors
+
+Zach
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+* Inventory System (Clue)
+
+Travis
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+* Report Candles Hovering
+* Add SetTitle()
+* Add Credits, Resume, Quit Handlers
+
+Adrian
+* Comment your files
+* Add noise interactions and background music
+* Apply appropriate facial expressions (maybe some interactivity)
+* Add some diversity
+* Add new lines where appropriate \\n
+
+## New Action Items
+Mitchel
+*
+
+Zach
+* 
+
+Travis
+* Items need to be able to have a different description [item, item]?
+
+Adrian
+* 
+
+
 # Meeting 15
 * Meet Start Time: 5:00pm
 * Date: 4/11/2020
