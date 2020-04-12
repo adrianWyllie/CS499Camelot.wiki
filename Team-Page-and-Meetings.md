@@ -6,51 +6,81 @@
 
 ## Update on Yesterday's Action Items
 Mitchel
-* Comment your files
-* Add noise interactions and background music
-* Apply appropriate facial expressions (maybe some interactivity)
-* Add some diversity
-* Add new lines where appropriate \\n
-* Report People blocking doors
+* Comment your files - Done, except for one
+* Add noise interactions and background music - Done
+* Apply appropriate facial expressions (maybe some interactivity) - Done 
+* Add some diversity - Done
+* Add new lines where appropriate \\n - Done
+* Report People blocking doors - Done
+* Reported Stool issues as well
+* Change Add clue to work with new function
+
 
 Zach
-* Comment your files
-* Add noise interactions and background music
-* Apply appropriate facial expressions (maybe some interactivity)
-* Add some diversity
-* Add new lines where appropriate \\n
-* Inventory System (Clue)
+* Comment your files - Done
+* Add noise interactions and background music - Done
+* Apply appropriate facial expressions (maybe some interactivity) - Done
+* Add some diversity - Done
+* Add new lines where appropriate \\n - Done
+* Inventory System (Clue) - Done
 
 Travis
-* Comment your files
-* Add noise interactions and background music
-* Apply appropriate facial expressions (maybe some interactivity)
-* Add some diversity
-* Add new lines where appropriate \\n
-* Report Candles Hovering
-* Add SetTitle()
-* Add Credits, Resume, Quit Handlers
+* Comment your files - Done
+* Add noise interactions and background music - Done
+* Apply appropriate facial expressions (maybe some interactivity) - Done 
+* Add some diversity - Done
+* Add new lines where appropriate \\n - Done
+* Add SetTitle() - Done, there is a bug
+* Add Credits, Resume, Quit Handlers - Done, Finish credits
 
 Adrian
-* Comment your files
-* Add noise interactions and background music
-* Apply appropriate facial expressions (maybe some interactivity)
-* Add some diversity
-* Add new lines where appropriate \\n
+* Comment your files - Done
+* Add noise interactions and background music - Done, check alchemistshop
+* Apply appropriate facial expressions (maybe some interactivity) - Done, TBD
+* Add some diversity - Done
+* Add new lines where appropriate \\n - Done
 
 ## New Action Items
 Mitchel
-*
+* Finish commenting one file
+* Missing some interactions
+* Make sure all options are on new line
+* pip install pytest
+* Write test cases for your scene
+* Sit and drink action tests
+* Change from afraid
 
 Zach
-* 
+* Gamelog for skybox
+* Write test cases for your scene
+* add_clue test
+* display clue
+* check master action tests
+* Add new lines
 
 Travis
-* Items need to be able to have a different description [item, item]?
+* Add us to the credits
+* Make credits work from home screen
+* Write test cases for your scene
+* inventory_management tests
+* mid_scene_narration
 
 Adrian
-* 
+* Write test cases for your scene
+* Talk controller tests
 
+WHAT IS LEFT:
+STORY
+CLUES FOR PURCELL 
+REPLAYABILITY ELEMENTS, wearing clothes or not --> Purcell clues
+Blind Bandit --> poison --> alchemist confession?
+
+ASSIGNMENT
+CODING PRESENTATION 
+FINAL PRESENTATION
+RESET FINAL
+CLUE SCORE
+CLUE PICKING GAME
 
 # Meeting 15
 * Meet Start Time: 5:00pm
@@ -91,7 +121,6 @@ Adrian
 * Apply appropriate facial expressions (maybe some interactivity)
 * Add some diversity
 * Add new lines where appropriate \\n
-
 
 # Meeting 14
 * Meet Start Time: 10:00am
