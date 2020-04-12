@@ -5,6 +5,17 @@
 * Wrote comments for the add_clue file
 * Wrote comments for castle_setup file
 * Wrote comments for begin_game file
+* Wrote comments for castle_controller file
+* Wrote comments for end_cutscene_setup file
+* Wrote comments for end_cutscene file
+* Created reset file for begin game globals
+* Wrote comments for master_action_controller file
+* Rearranged inventory management functions
+* Rearranged talk controller functions
+* Wrote comments for talk controller
+* Added sound effect to castle scene
+* Added new lines to dialogues and narrations
+* Added new inventory clue system
 
 
 # 4/8/2020
