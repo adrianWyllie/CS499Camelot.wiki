@@ -1,3 +1,59 @@
+# Meeting 17
+* Meet Start Time: 5:00pm
+* Date: 4/13/2020
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
+* Subject: Project Update for 4/16 Meeting
+
+## Update on Yesterday's Action Items
+Mitchel
+* Finish commenting one file - Done
+* Missing some interactions - Done
+* Make sure all options are on new line - Done
+* pip install pytest - Cancelled
+* Write test cases for your scene - Cancelled
+* Sit and drink action tests - Cancelled
+* Change from afraid - Done
+
+Zach
+* Gamelog for skybox - Still need to do
+* Write test cases for your scene - Done, rest was cancelled
+* add_clue test - cancelled
+* display clue - cancelled
+* check master action tests - cancelled
+* Add new lines - Still need to do
+* Reset functionality - new
+* Clue selection functionality - new
+
+Travis
+* Add us to the credits - bugged?
+* Make credits work from home screen - done
+* Write test cases for your scene - cancelled
+* inventory_management tests - cancelled
+* mid_scene_narration - cancelled
+
+Adrian
+* Write test cases for your scene - cancelled
+* Talk controller tests - cancelled
+
+## New Action Items
+Mitchel
+* Report Set Credits() bug
+* Tavern dialog changed depending variables
+
+Zach
+* Finish my clue selection algorithm
+* Outline presentation
+
+Travis
+* Face the guard?
+* Mess with freeze?
+* wearing_disguise gameplay changes
+
+Adrian
+* User Manual, see Canvas, example adding controller (see documentation)
+
+
+
 # Meeting 16
 * Meet Start Time: 5:00pm
 * Date: 4/12/2020
@@ -14,7 +70,6 @@ Mitchel
 * Report People blocking doors - Done
 * Reported Stool issues as well
 * Change Add clue to work with new function
-
 
 Zach
 * Comment your files - Done
