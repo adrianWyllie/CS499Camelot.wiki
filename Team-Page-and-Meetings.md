@@ -1,5 +1,41 @@
 # Meeting 17
 * Meet Start Time: 5:00pm
+* Date: 4/14/2020
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
+* Subject: Project Update for 4/16 Meeting
+
+## Update on Yesterday's Action Items
+Mitchel
+* Report Set Credits() bug
+* Tavern dialog changed depending variables
+
+Zach
+* Finish my clue selection algorithm
+* Outline presentation
+
+Travis
+* Face the guard?
+* Mess with freeze?
+* wearing_disguise gameplay changes
+
+Adrian
+* User Manual, see Canvas, example adding controller (see documentation)
+
+## New Action Items
+Mitchel
+* 
+Zach
+* 
+
+Travis
+* 
+
+Adrian
+* 
+
+
+# Meeting 17
+* Meet Start Time: 5:00pm
 * Date: 4/13/2020
 * Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
 * Subject: Project Update for 4/16 Meeting
