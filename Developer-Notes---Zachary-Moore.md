@@ -1,3 +1,18 @@
+# 4/14/2020
+* Reported skybox bug
+* Fixed read clue functionality
+* Full run through testing with reset functionality and end clue system
+
+# 4/11/2020
+* Wrote the reset functionality
+* Added clue selection system for end game
+
+# 4/10/2020
+* Wrote test for add_clue
+* Wrote test for reset_global
+* Wrote test for action
+* Added sound to castle scene
+
 # 4/9/2020
 * Wrote comments for the master game controller file
 * Reorganized master game controller function to make replayable
