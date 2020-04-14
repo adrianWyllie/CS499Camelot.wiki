@@ -6,32 +6,39 @@
 
 ## Update on Yesterday's Action Items
 Mitchel
-* Report Set Credits() bug
-* Tavern dialog changed depending variables
+* Report Set Credits() bug - Reported
+* Tavern dialog changed depending variables - Done
 
 Zach
-* Finish my clue selection algorithm
-* Outline presentation
+* Finish my clue selection algorithm - Finished clue selection
+* Outline presentation - Done
 
 Travis
-* Face the guard?
-* Mess with freeze?
-* wearing_disguise gameplay changes
+* Face the guard? - Done
+* Mess with freeze? - Camelot, talk with Dr. Ware
+* wearing_disguise gameplay changes - Done
 
 Adrian
 * User Manual, see Canvas, example adding controller (see documentation)
 
 ## New Action Items
 Mitchel
-* 
+* 5-8 F, NF review
+* Figure out crash
+* First 3 of metrics
+
 Zach
-* 
+* 1-4 F, NF review
+* Finish Coding Presentation
+* Let's play recording
 
 Travis
-* 
+* 9-12 F, NF review
+* Last 4 of metrics
 
 Adrian
-* 
+* User Manual
+* 13-16 F, NF review
 
 
 # Meeting 17
