@@ -23,7 +23,7 @@ Adrian
 
 ## New Action Items
 Mitchel
-* 5-8 F, NF review
+* 9-12 F, NF review
 * Figure out crash
 * First 3 of metrics
 
@@ -33,7 +33,7 @@ Zach
 * Let's play recording
 
 Travis
-* 9-12 F, NF review
+* 5-8 F, NF review
 * Last 4 of metrics
 
 Adrian
