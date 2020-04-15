@@ -1,3 +1,43 @@
+# Meeting 19
+* Meet Start Time: 5:00pm
+* Date: 4/15/2020
+* Attendees: Travis Conley, Zach Moore, Mitchel Dennis, Adrian Wylie
+* Subject: Project Update for 4/16 Meeting
+
+## Update on Yesterday's Action Items
+Mitchel
+* 9-12 F, NF review
+* Figure out crash
+* First 3 of metrics
+
+Zach
+* 1-4 F, NF review
+* Finish Coding Presentation
+* Let's play recording
+
+Travis
+* 5-8 F, NF review
+* Last 4 of metrics
+
+Adrian
+* User Manual
+* 13-16 F, NF review
+
+## New Action Items
+Mitchel
+* 
+
+Zach
+* 
+
+Travis
+* 
+
+Adrian
+* 
+
+
+
 # Meeting 18
 * Meet Start Time: 5:00pm
 * Date: 4/14/2020
