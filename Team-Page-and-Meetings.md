@@ -6,35 +6,44 @@
 
 ## Update on Yesterday's Action Items
 Mitchel
-* 9-12 F, NF review
-* Figure out crash
-* First 3 of metrics
+* 9-12 F, NF review -  started
+* Figure out crash - Done
+* First 3 of metrics - Finished, put in document
 
 Zach
-* 1-4 F, NF review
-* Finish Coding Presentation
-* Let's play recording
+* 1-4 F, NF review - Done
+* Finish Coding Presentation - Done
+* Let's play recording - Moved to today
 
 Travis
-* 5-8 F, NF review
-* Last 4 of metrics
+* 5-8 F, NF review - Done
+* Last 4 of metrics - Done
 
 Adrian
-* User Manual
-* 13-16 F, NF review
+* User Manual - delayed
+* 13-16 F, NF review 
 
 ## New Action Items
 Mitchel
-* 
+* Admin Manual
+* Finish 9-12 F, NF review 
+* Move metrics over
 
 Zach
-* 
+* Fix Developing story line gif
+* Let's play recording - Moved to today
+* Coding assignment testing top part
+
 
 Travis
-* 
+* Metrics slide
+* Code Touch ups
+* Write the blurb walkthrough
+* Make sure game runs for walkthrough
 
 Adrian
-* 
+* PLEASE GET USER MANUAL DONE
+* 13-16 F, NF review 
 
 
 
