@@ -20,6 +20,7 @@ Travis
 * Fixed bugs check
 * Write the blurb walkthrough
 * Copy metrics over to main file
+* Metrics slide in presentation
 
 # Meeting 19
 * Meet Start Time: 5:00pm
