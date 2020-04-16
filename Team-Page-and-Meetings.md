@@ -19,7 +19,7 @@ Travis
 * Game run throughs after WalkToSpot
 * Fixed bugs check
 * Write the blurb walkthrough
-
+* Copy metrics over to main file
 
 # Meeting 19
 * Meet Start Time: 5:00pm
