@@ -15,7 +15,7 @@ Mitchell
 * Walk to Spots
 
 Travis
-* Delete clue score from dying
+* Delete clue score from dying - Done
 * Game run throughs after WalkToSpot
 * Fixed bugs check
 * Write the blurb walkthrough
