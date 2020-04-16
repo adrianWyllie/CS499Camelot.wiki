@@ -18,6 +18,7 @@ Travis
 * Delete clue score from dying
 * Game run throughs after WalkToSpot
 * Fixed bugs check
+* Write the blurb walkthrough
 
 
 # Meeting 19
