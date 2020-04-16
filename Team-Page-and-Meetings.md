@@ -1,3 +1,25 @@
+# Meeting 20
+* Meet Start Time: 10:00am
+* Date: 4/16/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wyllie, Dr. Ware
+* Subject: Project Update with Dr. Ware
+
+Zach
+* Report sound bug with null 
+* Reset Bug
+* Inventory overlapping bug
+* Reading clues at end
+
+Mitchell
+* Enable Tavern Fire
+* Walk to Spots
+
+Travis
+* Delete clue score from dying
+* Game run throughs after WalkToSpot
+* Fixed bugs check
+
+
 # Meeting 19
 * Meet Start Time: 5:00pm
 * Date: 4/15/2020
