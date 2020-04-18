@@ -1,3 +1,51 @@
+# Meeting 21
+* Meet Start Time: 5:00PM
+* Date: 4/18/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wyllie
+* Subject: Project Update for Coding Presentation
+
+## Action Item Update
+Zach
+* Report sound bug with null - Done
+* Reset Bug - Done
+* Inventory overlapping bug - Done
+* Reading clues at end - Done
+
+Mitchell
+* Enable Tavern Fire
+* Walk to Spots
+
+Travis
+* Delete clue score from dying - Done
+* Game run throughs after WalkToSpot - Wait for Mitchell
+* Fixed bugs check - Wait for Mitchell
+* Write the blurb walkthrough - Done
+* Copy metrics over to main file -  Done
+* Metrics slide in presentation - Done
+
+Adrian
+* User Manual 
+* 13-16 F, NF review 
+
+## Remaining Items
+
+Zach 
+* Table of Contents
+* Add images for User Manual 
+
+Adrian
+* Upload user manual to repo
+
+Travis
+* Game run throughs after WalkToSpot - Wait for Mitchell
+* Fixed bugs check - Wait for Mitchell
+
+Mitchell
+* Enable Tavern Fire
+* Walk to Spots
+
+
+
 # Meeting 20
 * Meet Start Time: 10:00am
 * Date: 4/16/2020
