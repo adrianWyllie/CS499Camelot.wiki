@@ -43,6 +43,7 @@ Travis
 Mitchell
 * Enable Tavern Fire
 * Walk to Spots
+* Admin Manual
 
 
 
