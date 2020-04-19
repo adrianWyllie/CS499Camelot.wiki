@@ -7,26 +7,41 @@
 ## Action Item Update
 
 Travis
-* Game run throughs after WalkToSpot 
-* Fixed bugs check
+* Game run throughs after WalkToSpot - Done
+* Fixed bugs check - Finished
 
 Mitchell
-* Enable Tavern Fire
-* Walk to Spots
-* User Manual
-* F and NF
+* Enable Tavern Fire - Done
+* Walk to Spots - Done
+* Admin Manual - Done
+* F and NF - Done
 
 Zach 
-* Table of Contents
-* Add images for User Manual 
+* Table of Contents - Finished
+* Add images for User Manual - 
 
 Adrian
-* Upload user manual to repo
+* Upload user manual to repo - Done
+* Make Admin file Text file friendly
 
 
 ## Remaining Items
 
+Mitchell 
+* Report tavern fire bug
+* Finish Metrics point
+* Slides 2-3
 
+Travis 
+* Slides 4-10
+
+Zach
+* Upload images to user manual file
+* 11-18
+
+Adrian
+* 19-22
+* NF #16
 
 
 
