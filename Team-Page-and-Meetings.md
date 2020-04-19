@@ -1,3 +1,36 @@
+# Meeting 22
+* Meet Start Time: 5:00PM
+* Date: 4/19/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wyllie
+* Subject: Project Update for Coding Presentation
+
+## Action Item Update
+
+Travis
+* Game run throughs after WalkToSpot 
+* Fixed bugs check
+
+Mitchell
+* Enable Tavern Fire
+* Walk to Spots
+* User Manual
+* F and NF
+
+Zach 
+* Table of Contents
+* Add images for User Manual 
+
+Adrian
+* Upload user manual to repo
+
+
+## Remaining Items
+
+
+
+
+
+
 # Meeting 21
 * Meet Start Time: 5:00PM
 * Date: 4/18/2020
