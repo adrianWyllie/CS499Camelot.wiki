@@ -1,3 +1,27 @@
+# Meeting 23
+* Meet Start Time: 5:00PM
+* Date: 4/20/2020
+* Attendees: Travis Conley, Zach Moore, Mitchell Dennis, Adrian Wyllie
+* Subject: Project Update for Coding Presentation
+
+## Update on Remaining Items
+
+Mitchell 
+* Report tavern fire bug - Done
+* Finish Metrics point - Almost Done
+* Slides 2-3
+
+Travis 
+* Slides 4-10
+
+Zach
+* Upload images to user manual file
+* 11-18
+
+Adrian
+* 19-22
+* NF #16
+
 # Meeting 22
 * Meet Start Time: 5:00PM
 * Date: 4/19/2020
