@@ -1,3 +1,19 @@
+### 4/15 - 4/21
+* Added six different branching dialog moments for various characters
+* Finalized a few bug fixes across all the files within the experience manager
+* Added to Coding Assignment Google Doc and PowerPoint slides
+
+### 3/25 - 4/14
+* Added sound effects to specific actions
+* Added comments for all remaining code snippets
+* Added background sounds to every scene
+* Implemented updated inventory system that can support more string formats
+
+### 3/11 - 3/24
+* Implemented original inventory management system
+* Fully completed dungeon scene
+* Reported a few sound bugs
+
 ### Week of 3/03 - 3/10
 * Started architecture design assignment
 * Presented architecture to Dr. Ware during biweekly meeting
