@@ -1,3 +1,24 @@
+## 4/13/2020
+
+## 4/06/2020
+* Edited city scenes to properly create characters. 
+* Characters weren't being created due to the use of outdated an CreateCharacter() function format. 
+* Wrote WalkToSpot() commands for five characters to temporarily solve a bug where characters spawn in locations preventing execution of Open() and Exit() functions. This bug was terminal preventing the execution of all other commands after the bug was observed.
+* Created preliminary characters and dialogue in the tavern scene and prepared for uploading.
+* Edited CityScene.py to include opening narration
+* Edited master_action_controller.py to execute CityScene and the tavern scene
+* Created logic that determines previous scene locations to allow for continuous transitions between different scene locations in accordance with the functioning requirements
+## 3/30/2020
+* Successfully compiled and ran all new scenes from the Wildcat Coding Team Experience Manager.
+* Edited and developed city scenes fixing minor bugs and glitches.
+* Began developing more robust dialogue and clues to the city scene dialogue
+## 3/23/2020
+* Uploaded completed city scene to github.
+* Documented difficulties downloading and running both the default experience manager and the experience manager developed by the Wildcat Coding Team.
+* Determined the installation of Anaconda's Spyder Python Editor creates advanced difficulties for running the Wildcat Coding Team experience manager.
+* Determined the Java download from the main Java website (Java 8) is inadequate to use with the default experience manager. Java 11 is required.
+* Updated dialogue and talk controller to include new scene text.
+* Attended all remote meetings
 ## 3/09/2020
 * Worked on Architecture assignment
 * Attended meeting on 3/5 with Dr. Ware and the development team
