@@ -1,5 +1,29 @@
+## 4/20/2020
+* Added missing interactions to characters in the tavern and city scene.
+* Corrected bugs and crashing associated with updates to the tavern scene and the Camelot update to 1.1.5
+* Completed the complexity metric in the coding assignment.
+* Completed functioning requirements nine, ten, and eleven in the coding assignment.
+* Completed non-functioning requirements nine, ten, and eleven in the coding assignment.
+* Determined only one of the character WalkToSpot functions needed updating in the Camelot update to 1.1.5
+* Completed several complete playthroughs of Camelot to search for additional bugs.
+* Edited the tavern scene setup in begin_game.py to create a campfire effect.
+* Wrote the Administrator Manual for the Wildcat Coding Team's experience manager.
+* Reviewed slides for project presentation on April 21, 2020
+* Attended daily meetings.
 ## 4/13/2020
-
+* Added sound effects and music to tavern_scene.py
+* Added sound effects and music to city_scene.py
+* Added character development changes to city_scene.py including unique facial expressions.
+* Added character development changes to tavern_scene.py including unique facial expressions.
+* Added comments to tavern_scene.py
+* Added comments to tavern_setup.py
+* Added comments to city_setup.py
+* Added comments to city_scene.py
+* Reported a bug preventing the changing of the credits from the 
+* Added substantial dialogue depth and diverse storyline functionality to the tavern and city scenes. 
+* Added disguise wearing logic functionality to the tavern scenes.
+* Reported bug with the SetExpression() and problems within the Camelot documentation.
+* Attended daily team meetings.
 ## 4/06/2020
 * Edited city scenes to properly create characters. 
 * Characters weren't being created due to the use of outdated an CreateCharacter() function format. 
@@ -8,6 +32,8 @@
 * Edited CityScene.py to include opening narration
 * Edited master_action_controller.py to execute CityScene and the tavern scene
 * Created logic that determines previous scene locations to allow for continuous transitions between different scene locations in accordance with the functioning requirements
+* Implemented new add_clue.py methods, functionality, and logic for dialogue in the tavern and city scenes.
+* Attended daily team meetings.
 ## 3/30/2020
 * Successfully compiled and ran all new scenes from the Wildcat Coding Team Experience Manager.
 * Edited and developed city scenes fixing minor bugs and glitches.
