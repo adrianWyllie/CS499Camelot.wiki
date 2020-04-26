@@ -1,3 +1,5 @@
+## 4/27/2020
+* Attended prep meeting for final presentations and reviewed critical feedback.
 ## 4/20/2020
 * Added missing interactions to characters in the tavern and city scene.
 * Corrected bugs and crashing associated with updates to the tavern scene and the Camelot update to 1.1.5
